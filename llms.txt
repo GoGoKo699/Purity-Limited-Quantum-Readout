@@ -1,0 +1,23 @@
+# Purity-limited quantum readout
+
+One reversible joint operation on nearly unpolarized iid qubits and one known independent helper register precedes independent noisy binary detection. The target is simultaneous local Fisher information about all three Bloch coordinates. Hold the measurement fixed at the calibrated center. Allow arbitrary unitary cost, with no resets or extra quantum workspace.
+
+## Scientific routes
+
+- README.md introduces the question and examples.
+- science/README.md gives the order of the proof.
+- science/model.md gives the exact matrix objective, noise assumptions and two theorems.
+- science/spectrum.md explains typical spectral weight and why a mean is insufficient.
+- science/spin.md constructs a joint projective measurement and bounds its weighted error.
+- science/coding.md explains how a prefix reports three scores while a suffix preserves reversibility.
+- science/converse.md rules out full recovery in the radial direction when the criterion fails.
+- science/endpoint.md treats exact maximal mixing with absent or uniform helpers. It needs both a basis and a labeling.
+- science/examples.md contains the unflagged mixture, the optimal two-bit permutation and the radial exponential loss bounds.
+
+## Study, attribution and reproduction
+
+- learning/README.md, learning/ANCHOR.md, learning/MILESTONES.md and learning/BRIDGE.md introduce the metric and develop the readout argument.
+- references/RELATED_WORK.md and references/references.bib distinguish general-channel preprocessing and established ingredients.
+- verification/README.md documents verification/check_readout.py and verification/requirements.txt.
+
+The detector flip rate stays bounded away from zero. The main test concerns divergence in probability, with helper eigenlabels sampled according to their eigenvalues. The user of the apparatus never observes those labels directly. The scalar loss exponent does not specify the joint convergence rate. The finite checks do not establish asymptotic optimality.
