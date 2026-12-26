@@ -47,7 +47,7 @@ Zero eigenvalues are never sampled. With no helper take $`W=0`$. The sampled ind
 2. The random variable below diverges in probability, meaning it exceeds every fixed bound with probability tending to one.
 
 ```math
-\boxed{\eta^2(R+W)\ \xrightarrow{\mathrm{P}}\ +\infty}
+\boxed{\eta^2(R+W)\ \to\ +\infty\quad\text{in probability}}
 ```
 
 3. For some integers $`0\le L\le N`$ with $`\eta^2 L\to\infty`$, the largest $`2^{N-L}`$ eigenvalues of the nominal joint input have total weight tending to one.
